@@ -1,1 +1,1 @@
-Welcome to the algorithm wiki!
+[유니온 파인드](https://github.com/Sooltudy/algorithm/wiki/%EC%9C%A0%EB%8B%88%EC%98%A8-%ED%8C%8C%EC%9D%B8%EB%93%9C)

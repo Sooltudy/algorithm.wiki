@@ -1,2 +1,2 @@
-[유니온 파인드](https://github.com/Sooltudy/algorithm/wiki/%EC%9C%A0%EB%8B%88%EC%98%A8-%ED%8C%8C%EC%9D%B8%EB%93%9C)<pr/>
+[유니온 파인드](https://github.com/Sooltudy/algorithm/wiki/%EC%9C%A0%EB%8B%88%EC%98%A8-%ED%8C%8C%EC%9D%B8%EB%93%9C)</pr>
 [2021년 5월 20일 회고](https://github.com/Sooltudy/algorithm/wiki/%EC%88%A0%ED%84%B0%EB%94%94-%ED%9A%8C%EA%B3%A0-2021%EB%85%84-5%EC%9B%94-20%EC%9D%BC)
